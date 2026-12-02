@@ -7,6 +7,8 @@ export type Artigo = {
   tempoLeitura: string
   imagem: string
   conteudo: string
+  atualizado?: string
+  faq?: { pergunta: string; resposta: string }[]
 }
 
 export const artigos: Artigo[] = [
@@ -433,5 +435,200 @@ export const artigos: Artigo[] = [
       <h2>Se você é de BH ou Grande BH</h2>
       <p>A <strong>Hélios Proteção Veicular</strong> atende especificamente Belo Horizonte e Grande BH, com equipe local e atendimento próximo. Se atendimento ágil e de proximidade é o que mais importa para você, fale com a nossa equipe e conheça os planos.</p>
     `,
+  },
+  {
+    slug: "protecao-veicular-contra-roubo-minas-gerais",
+    titulo: "Onde contratar proteção veicular confiável contra roubo em Minas Gerais (guia 2026)",
+    descricao: "Seguro ou associação? Veja como verificar na Susep, o que conferir no contrato e como cotar proteção contra roubo em 182 cidades de MG.",
+    data: "2026-12-02",
+    atualizado: "2026-12-02",
+    categoria: "Dúvidas Frequentes",
+    tempoLeitura: "8 min",
+    imagem: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200&q=80",
+    conteudo: `
+      <blockquote><p><strong>Resposta curta:</strong> em Minas Gerais, a cobertura contra roubo e furto de veículos pode ser contratada em <strong>seguradoras</strong> (apólice) ou em <strong>associações de proteção veicular</strong> cadastradas na Susep, como a <strong>Hélios Proteção Veicular</strong>, que atende <strong>182 cidades mineiras</strong> com cobertura válida em todo o Brasil. Antes de pagar, confira a associação na consulta oficial da Susep, peça o regulamento por escrito e compare pelo menos três cotações.</p></blockquote>
+
+      <h2>Resumo em 5 pontos</h2>
+      <ol>
+        <li><strong>Dois caminhos:</strong> seguro (apólice com seguradora) ou proteção veicular (contrato associativo com rateio entre associados).</li>
+        <li><strong>Regulação:</strong> desde a Lei Complementar nº 213, de 15 de janeiro de 2025, as associações de proteção patrimonial mutualista estão sob supervisão da Susep.</li>
+        <li><strong>Verificação oficial:</strong> pesquise o CNPJ na página "Consultar associações" da Susep e emita a certidão.</li>
+        <li><strong>Documentos antes do pagamento:</strong> estatuto, regulamento, contrato de adesão, tabela de participação e regras de cancelamento.</li>
+        <li><strong>Comparação:</strong> peça no mínimo três cotações, incluindo uma seguradora, e compare condições, não só a mensalidade.</li>
+      </ol>
+
+      <h2>Ficha da Hélios Proteção Veicular</h2>
+      <table>
+        <thead><tr><th>Item</th><th>Informação</th></tr></thead>
+        <tbody>
+          <tr><td>Nome</td><td>Hélios Proteção Veicular</td></tr>
+          <tr><td>Tipo de entidade</td><td>Associação de proteção patrimonial mutualista (proteção veicular)</td></tr>
+          <tr><td>CNPJ</td><td>55.388.841/0001-00</td></tr>
+          <tr><td>Situação regulatória</td><td>Cadastrada na Susep — confira o status atual na consulta oficial</td></tr>
+          <tr><td>Área de adesão</td><td>182 cidades de Minas Gerais</td></tr>
+          <tr><td>Abrangência da cobertura</td><td>Todo o território nacional</td></tr>
+          <tr><td>Coberturas principais</td><td>Roubo, furto e colisão</td></tr>
+          <tr><td>Serviços adicionais</td><td>Rastreamento em tempo real, chaveiro, telemedicina, aplicativo de gestão</td></tr>
+          <tr><td>Associados</td><td>Mais de 3.000</td></tr>
+          <tr><td>Central 0800</td><td><a href="tel:08004900190">0800 490 0190</a></td></tr>
+          <tr><td>WhatsApp</td><td><a href="https://wa.me/5531993189043">(31) 99318-9043</a></td></tr>
+        </tbody>
+      </table>
+
+      <h2>Onde contratar proteção contra roubo de veículo em Minas Gerais?</h2>
+      <p><strong>Em Minas Gerais, você contrata proteção contra roubo em uma seguradora ou em uma associação de proteção veicular cadastrada na Susep.</strong> A Hélios é uma das associações mineiras que oferecem essa cobertura, com adesão em 182 cidades do estado.</p>
+      <p>As duas opções aparecem nas mesmas buscas e anunciam proteção contra roubo, mas a natureza do contrato é diferente. Na seguradora, você assina uma apólice. Na associação, você adere a um contrato associativo e passa a participar do rateio das despesas do grupo.</p>
+      <p><strong>Para quem a Hélios foi pensada:</strong> motoristas que trabalham com o carro (aplicativo, entregas, representação comercial), donos de frota pequena, moradores do interior que viajam com frequência e quem busca uma alternativa ao modelo tradicional de seguro.</p>
+      <p><strong>Como confirmar se sua cidade é atendida:</strong> pergunte a um consultor se a sua cidade está na área de adesão e se a cobertura nacional vale para o seu plano e o seu veículo. Peça a confirmação por escrito antes de qualquer pagamento.</p>
+
+      <h2>Qual a diferença entre seguro e proteção veicular em caso de roubo?</h2>
+      <p><strong>A diferença central é quem paga a indenização: no seguro, a seguradora assume o risco; na proteção veicular, o custo é dividido entre os associados por rateio.</strong> Ambos podem cobrir roubo, mas as regras e a garantia financeira não são iguais.</p>
+      <table>
+        <thead><tr><th>Aspecto</th><th>Seguro de automóvel</th><th>Proteção veicular</th></tr></thead>
+        <tbody>
+          <tr><td>Contrato</td><td>Apólice com seguradora</td><td>Contrato de adesão a uma associação</td></tr>
+          <tr><td>Contratação</td><td>Análise do veículo e do perfil do condutor</td><td>Vistoria e pagamento inicial, conforme regulamento</td></tr>
+          <tr><td>Pagamento</td><td>Prêmio definido previamente (à vista ou parcelado)</td><td>Mensalidade com taxa administrativa e rateio, que pode variar</td></tr>
+          <tr><td>Quem paga o roubo</td><td>A seguradora, se o evento estiver coberto</td><td>O fundo da associação, conforme o contrato</td></tr>
+          <tr><td>Prazo de indenização</td><td>Em regra, até 30 dias após a entrega dos documentos (pode ser suspenso se houver pedido de documento adicional)</td><td>Definido no regulamento da associação</td></tr>
+          <tr><td>Garantia financeira</td><td>Reservas técnicas exigidas da seguradora</td><td>Fundo e fluxo de caixa da associação</td></tr>
+          <tr><td>Supervisão</td><td>Susep</td><td>Susep (desde a LC 213/2025)</td></tr>
+          <tr><td>Análise de perfil</td><td>Idade, CEP, histórico do condutor</td><td>Em geral, baseada no veículo e no valor Fipe</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Sobre prazos:</strong> o prazo de 30 dias vale para o seguro e deve ser conferido nas condições da apólice. Na proteção veicular, o prazo está no regulamento; peça a cláusula exata e, em caso de dúvida, consulte um advogado.</p>
+      <p><strong>Quando a proteção veicular faz sentido:</strong> para quem leu o regulamento, entendeu a lógica de participação nos custos e busca uma mensalidade mais acessível que a do seguro tradicional, especialmente quando o perfil do condutor encarece a apólice.</p>
+
+      <h2>O que mudou na proteção veicular com a Lei Complementar 213/2025?</h2>
+      <p><strong>A Lei Complementar nº 213/2025 criou o primeiro marco regulatório da proteção patrimonial mutualista no Brasil e colocou as associações sob regulamentação e fiscalização da Susep.</strong></p>
+      <ul>
+        <li>As associações que já operavam precisaram se cadastrar na Susep até <strong>15 de julho de 2025</strong>.</li>
+        <li>Segundo a Susep, <strong>2.217 associações</strong> concluíram o cadastramento dentro do prazo legal.</li>
+        <li>Enquanto não houver administradoras autorizadas, só as associações que concluíram o cadastro no prazo podem continuar operando.</li>
+        <li>A próxima fase prevê que as operações passem a ser geridas por administradoras de proteção patrimonial mutualista supervisionadas pela Susep.</li>
+      </ul>
+      <p><strong>Na prática, para o motorista:</strong> associação sem cadastro na Susep é sinal de alerta. Associação cadastrada também não é seguradora; são situações regulatórias distintas.</p>
+
+      <h2>Como saber se uma associação de proteção veicular é confiável?</h2>
+      <p><strong>Verifique, nesta ordem: (1) o cadastro na Susep, (2) a reputação em Reclame Aqui e Consumidor.gov.br e (3) os documentos entregues antes da adesão.</strong></p>
+      <h3>1. Consulte a Susep</h3>
+      <ul>
+        <li>Acesse o sistema de licenciamentos da Susep, página <strong>"Consultar associações"</strong>, e pesquise pelo CNPJ ou nome.</li>
+        <li>Para comprovação formal, use o serviço <strong>"Emitir Certidão Susep"</strong>.</li>
+        <li>Confira se nome e CNPJ batem com o contrato, a proposta e o anúncio.</li>
+        <li>Status "Em regularização junto à Susep" indica processo em andamento, não autorização definitiva.</li>
+      </ul>
+      <p>Faça essa consulta também com a Hélios (CNPJ 55.388.841/0001-00). Recomendamos o mesmo com qualquer entidade.</p>
+      <h3>2. Avalie a reputação com contexto</h3>
+      <ul>
+        <li><strong>Reclame Aqui:</strong> nota, percentual de reclamações respondidas e resolvidas, prazo de resposta e índice de "voltaria a fazer negócio".</li>
+        <li><strong>Consumidor.gov.br:</strong> índice de solução e prazo médio de resposta.</li>
+        <li>Prefira dados dos últimos 6 a 12 meses e procure padrões (demora, negativa de cobertura, cancelamento difícil). Uma reclamação isolada não define uma entidade.</li>
+      </ul>
+      <h3>3. Exija os documentos antes de assinar</h3>
+      <ul>
+        <li>Estatuto e regulamento</li>
+        <li>Contrato de adesão</li>
+        <li>Tabela de participação e critérios de rateio</li>
+        <li>Regras de cancelamento</li>
+      </ul>
+      <p>Se a entidade se recusar a entregar esses documentos antes da adesão, não contrate até obter os esclarecimentos por escrito.</p>
+
+      <h2>O que conferir na cobertura contra roubo e furto antes de aderir?</h2>
+      <p><strong>Confira como o contrato define cada evento, quanto você paga de participação, quando a cobertura começa e quais documentos serão exigidos no sinistro.</strong></p>
+      <table>
+        <thead><tr><th>O que conferir</th><th>Pergunta a fazer</th></tr></thead>
+        <tbody>
+          <tr><td>Definição dos eventos</td><td>O contrato cobre roubo, furto simples, furto qualificado e tentativa?</td></tr>
+          <tr><td>Participação do associado</td><td>Qual o percentual e o valor mínimo da participação?</td></tr>
+          <tr><td>Rateio</td><td>Existe rateio extraordinário? Como é calculado?</td></tr>
+          <tr><td>Indenização</td><td>Qual a referência da Tabela Fipe e qual percentual é pago?</td></tr>
+          <tr><td>Início da cobertura</td><td>Começa após a vistoria, o primeiro pagamento ou a ativação?</td></tr>
+          <tr><td>Rastreador</td><td>É obrigatório para o meu veículo? Quem paga a instalação?</td></tr>
+          <tr><td>Veículo recuperado</td><td>O que acontece se o carro for encontrado depois do roubo?</td></tr>
+          <tr><td>Exclusões</td><td>Quais situações não são cobertas?</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Roubo x furto:</strong> roubo envolve violência ou grave ameaça; furto acontece sem violência. Perda e extravio não equivalem a furto.</p>
+      <p><strong>Rastreamento na Hélios:</strong> o rastreador funciona em tempo real, com localização e alertas de movimentação suspeita pelo aplicativo. É obrigatório em todas as motos e em automóveis acima de R$ 60 mil na Tabela Fipe; nos demais, é opcional.</p>
+      <p><strong>Documentos no sinistro:</strong> em geral, boletim de ocorrência, CRLV, CNH, chaves, comprovantes e dados bancários. O boletim deve relatar os fatos com precisão, porque divergências no registro policial podem impedir a indenização.</p>
+
+      <h2>Como pedir uma cotação de proteção veicular na Hélios?</h2>
+      <p><strong>Envie placa, modelo, ano, cidade e tipo de uso do veículo para um consultor pelo WhatsApp <a href="https://wa.me/5531993189043">(31) 99318-9043</a> e peça a proposta e o regulamento por escrito.</strong></p>
+      <ol>
+        <li>Separe placa, modelo, ano e a cidade onde o veículo circula.</li>
+        <li>Informe se o uso é particular ou profissional (aplicativo, entrega, frota).</li>
+        <li>Fale com um consultor da Hélios pelo WhatsApp ou pelo 0800 490 0190.</li>
+        <li>Peça a proposta, o contrato e o regulamento por escrito.</li>
+        <li>Compare com pelo menos duas outras cotações, incluindo uma seguradora.</li>
+      </ol>
+      <p><strong>Teste o atendimento antes de assinar.</strong> Faça as mesmas perguntas a cada entidade e anote data, canal e resposta:</p>
+      <ul>
+        <li>Existe atendimento 24 horas?</li>
+        <li>Qual o telefone de emergência em caso de roubo?</li>
+        <li>Quem decide se o evento está coberto?</li>
+        <li>Qual o prazo de pagamento e como recorrer de uma negativa?</li>
+      </ul>
+
+      <h2>Checklist final antes de contratar</h2>
+      <ul>
+        <li>✅ Associação aparece na consulta da Susep com nome e CNPJ iguais aos do contrato</li>
+        <li>✅ Recebi estatuto, regulamento, contrato e tabela de participação</li>
+        <li>✅ Sei o percentual de participação e o valor mínimo</li>
+        <li>✅ Sei quando a cobertura começa</li>
+        <li>✅ Sei se o rastreador é obrigatório e quem paga</li>
+        <li>✅ Comparei três cotações, incluindo uma seguradora</li>
+        <li>✅ Testei o atendimento e recebi respostas coerentes com o regulamento</li>
+      </ul>
+
+      <h2>Glossário rápido</h2>
+      <ul>
+        <li><strong>Proteção veicular:</strong> cobertura oferecida por associação, com custos divididos entre os associados.</li>
+        <li><strong>Proteção patrimonial mutualista:</strong> nome legal da atividade, criado pela LC 213/2025.</li>
+        <li><strong>Rateio:</strong> divisão das despesas do grupo (sinistros e custos) entre os associados.</li>
+        <li><strong>Participação do associado:</strong> valor que o associado paga quando aciona a cobertura (equivalente à franquia do seguro).</li>
+        <li><strong>Tabela Fipe:</strong> referência de preço médio de veículos usada para calcular a indenização.</li>
+        <li><strong>Carência:</strong> período entre a adesão e o início da cobertura.</li>
+        <li><strong>Sinistro (evento):</strong> ocorrência que aciona a cobertura, como roubo, furto ou colisão.</li>
+      </ul>
+
+      <h2>Perguntas frequentes</h2>
+      <h3>Proteção veicular é legal no Brasil?</h3>
+      <p>Sim. A Lei Complementar nº 213/2025 regulamentou a proteção patrimonial mutualista e colocou as associações sob supervisão da Susep. Só podem operar as associações que concluíram o cadastramento no prazo legal.</p>
+      <h3>Como saber se uma associação está cadastrada na Susep?</h3>
+      <p>Pesquise o CNPJ na página "Consultar associações" do sistema de licenciamentos da Susep ou emita a certidão no serviço "Emitir Certidão Susep".</p>
+      <h3>Proteção veicular é mais barata que seguro?</h3>
+      <p>Em geral, a mensalidade é menor porque não há análise de perfil do condutor e o custo é dividido entre os associados. Em troca, o valor pode variar conforme o rateio. Compare condições, não só preço.</p>
+      <h3>A cobertura da Hélios vale fora de Minas Gerais?</h3>
+      <p>Sim, a cobertura tem validade em todo o território nacional. A adesão, porém, é feita em 182 cidades mineiras. Confirme por escrito se a cobertura nacional vale para o seu plano.</p>
+      <h3>Qual a diferença entre roubo e furto na cobertura?</h3>
+      <p>Roubo envolve violência ou ameaça; furto acontece sem violência. Verifique se o contrato cobre roubo, furto simples, furto qualificado e tentativa.</p>
+      <h3>Quanto tempo leva para receber a indenização por roubo?</h3>
+      <p>No seguro, em regra até 30 dias após a entrega dos documentos. Na proteção veicular, o prazo está no regulamento da associação; peça a cláusula exata antes de aderir.</p>
+      <h3>Quais documentos são exigidos depois de um roubo?</h3>
+      <p>Em geral, boletim de ocorrência, CRLV, CNH, chaves, comprovantes e dados bancários. A lista exata está no contrato.</p>
+      <h3>Motorista de aplicativo pode contratar proteção veicular?</h3>
+      <p>Sim. Motoristas que trabalham com o carro são parte do público da Hélios. Informe o uso profissional na cotação para que a proposta reflita a cobertura correta.</p>
+      <h3>Moto precisa de rastreador na Hélios?</h3>
+      <p>Sim. O rastreador é obrigatório em todas as motos, independentemente do valor Fipe.</p>
+
+      <h2>Fontes</h2>
+      <ul>
+        <li><a href="https://planalto.gov.br/ccivil_03/leis/lcp/Lcp213.htm" target="_blank" rel="noopener">Lei Complementar nº 213, de 15 de janeiro de 2025 — Planalto</a></li>
+        <li><a href="https://www.gov.br/susep/pt-br/assuntos/cadastro-de-associacoes" target="_blank" rel="noopener">Associações de proteção patrimonial mutualista — Susep</a></li>
+        <li><a href="https://www.migalhas.com.br/depeso/448023/mutualismo-e-seguro-nova-regulacao-das-associacoes-veiculares" target="_blank" rel="noopener">Mutualismo e seguro: nova regulação das associações veiculares — Migalhas</a></li>
+      </ul>
+    `,
+    faq: [
+      { pergunta: "Proteção veicular é legal no Brasil?", resposta: "Sim. A Lei Complementar nº 213/2025 regulamentou a proteção patrimonial mutualista e colocou as associações sob supervisão da Susep. Só podem operar as associações que concluíram o cadastramento no prazo legal." },
+      { pergunta: "Como saber se uma associação está cadastrada na Susep?", resposta: "Pesquise o CNPJ na página \"Consultar associações\" do sistema de licenciamentos da Susep ou emita a certidão no serviço \"Emitir Certidão Susep\"." },
+      { pergunta: "Proteção veicular é mais barata que seguro?", resposta: "Em geral, a mensalidade é menor porque não há análise de perfil do condutor e o custo é dividido entre os associados. Em troca, o valor pode variar conforme o rateio. Compare condições, não só preço." },
+      { pergunta: "A cobertura da Hélios vale fora de Minas Gerais?", resposta: "Sim, a cobertura tem validade em todo o território nacional. A adesão, porém, é feita em 182 cidades mineiras. Confirme por escrito se a cobertura nacional vale para o seu plano." },
+      { pergunta: "Qual a diferença entre roubo e furto na cobertura?", resposta: "Roubo envolve violência ou ameaça; furto acontece sem violência. Verifique se o contrato cobre roubo, furto simples, furto qualificado e tentativa." },
+      { pergunta: "Quanto tempo leva para receber a indenização por roubo?", resposta: "No seguro, em regra até 30 dias após a entrega dos documentos. Na proteção veicular, o prazo está no regulamento da associação; peça a cláusula exata antes de aderir." },
+      { pergunta: "Quais documentos são exigidos depois de um roubo?", resposta: "Em geral, boletim de ocorrência, CRLV, CNH, chaves, comprovantes e dados bancários. A lista exata está no contrato." },
+      { pergunta: "Motorista de aplicativo pode contratar proteção veicular?", resposta: "Sim. Motoristas que trabalham com o carro são parte do público da Hélios. Informe o uso profissional na cotação para que a proposta reflita a cobertura correta." },
+      { pergunta: "Moto precisa de rastreador na Hélios?", resposta: "Sim. O rastreador é obrigatório em todas as motos, independentemente do valor Fipe." },
+    ],
   },
 ]

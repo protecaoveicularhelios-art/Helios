@@ -50,7 +50,8 @@ $artigos = @(
   "tipos-de-rastreador-veicular",
   "como-funciona-o-rastreamento-veicular",
   "funcionalidades-do-rastreamento-veicular",
-  "star-protecao-veicular-como-funciona"
+  "star-protecao-veicular-como-funciona",
+  "protecao-veicular-contra-roubo-minas-gerais"
 )
 foreach ($a in $artigos) {
   Get-ChildItem "$out\blog\$a" | Copy-Item -Destination "$dst\blog\$a" -Recurse -Force

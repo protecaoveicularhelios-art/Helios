@@ -43,18 +43,37 @@ export default async function ArtigoPage({ params }: { params: Promise<{ slug: s
     headline: artigo.titulo,
     description: artigo.descricao,
     datePublished: artigo.data,
+    dateModified: artigo.atualizado ?? artigo.data,
+    inLanguage: "pt-BR",
+    image: artigo.imagem,
     author: { "@type": "Organization", name: "Hélios Proteção Veicular" },
     publisher: {
       "@type": "Organization",
       name: "Hélios Proteção Veicular",
       url: "https://heliosprotecaoveicular.com.br",
+      taxID: "55.388.841/0001-00",
+      telephone: "+55-800-490-0190",
+      areaServed: { "@type": "State", name: "Minas Gerais" },
     },
     url: `https://heliosprotecaoveicular.com.br/blog/${artigo.slug}/`,
   }
 
+  const faqLd = artigo.faq?.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: artigo.faq.map((f) => ({
+          "@type": "Question",
+          name: f.pergunta,
+          acceptedAnswer: { "@type": "Answer", text: f.resposta },
+        })),
+      }
+    : null
+
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
       <Header />
       <main style={{ fontFamily: "'Montserrat', sans-serif" }}>
 
@@ -74,7 +93,11 @@ export default async function ArtigoPage({ params }: { params: Promise<{ slug: s
               {artigo.titulo}
             </h1>
             <div className="flex gap-4 text-[#a0b4cc] text-sm">
-              <span>{formatarData(artigo.data)}</span>
+              <span>
+                {artigo.atualizado && artigo.atualizado !== artigo.data
+                  ? `Atualizado em ${formatarData(artigo.atualizado)}`
+                  : formatarData(artigo.data)}
+              </span>
               <span>·</span>
               <span>{artigo.tempoLeitura} de leitura</span>
             </div>

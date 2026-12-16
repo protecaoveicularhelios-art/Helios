@@ -51,7 +51,10 @@ $artigos = @(
   "como-funciona-o-rastreamento-veicular",
   "funcionalidades-do-rastreamento-veicular",
   "star-protecao-veicular-como-funciona",
-  "protecao-veicular-contra-roubo-minas-gerais"
+  "protecao-veicular-contra-roubo-minas-gerais",
+  "o-que-e-protecao-veicular",
+  "vantagens-protecao-veicular-custo-menor-que-seguro",
+  "melhor-protecao-contra-roubo-controle-pelo-celular"
 )
 foreach ($a in $artigos) {
   Get-ChildItem "$out\blog\$a" | Copy-Item -Destination "$dst\blog\$a" -Recurse -Force
@@ -78,7 +81,7 @@ git add novo-site/
 git add helios-source/
 git commit -m "$mensagem
 
-Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>"
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
 git push origin main
 
 Write-Host ""
